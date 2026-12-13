@@ -1,8 +1,8 @@
 # Status
 
-Uppdaterad 2026-12-12 21:01 UTC.
+Uppdaterad 2026-12-13 20:20 UTC.
 
-**Senaste svep:** ⚠️ för 299 minuter sedan (2026-12-12T16:01 UTC)
+**Senaste svep:** ⚠️ för 834 minuter sedan (2026-12-13T06:25 UTC)
 
 | | |
 |---|---|
@@ -12,7 +12,7 @@ Uppdaterad 2026-12-12 21:01 UTC.
 | Fel | 0 |
 | Buffert | 0.12 GB i 2 objekt |
 
-**Senaste packning:** för 11 timmar sedan — 1 perioder klara, 0 misslyckade.
+**Senaste packning:** för 15 timmar sedan — 1 perioder klara, 0 misslyckade.
 
 ## Arkivet
 
