@@ -1,18 +1,18 @@
 # Status
 
-Uppdaterad 2026-12-14 23:23 UTC.
+Uppdaterad 2026-12-16 01:31 UTC.
 
-**Senaste svep:** ⚠️ för 804 minuter sedan (2026-12-14T09:59 UTC)
+**Senaste svep:** ⚠️ för 1091 minuter sedan (2026-12-15T07:20 UTC)
 
 | | |
 |---|---|
 | Kameror | 817 |
-| Nya bilder i svepet | 817 |
-| Oförändrade | 0 |
+| Nya bilder i svepet | 816 |
+| Oförändrade | 1 |
 | Fel | 0 |
 | Buffert | 0.00 GB i 0 objekt |
 
-**Senaste packning:** för 8 timmar sedan — 2 perioder klara, 0 misslyckade.
+**Senaste packning:** för 11 timmar sedan — 1 perioder klara, 0 misslyckade.
 
 ## Arkivet
 
