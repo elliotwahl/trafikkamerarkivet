@@ -1,18 +1,18 @@
 # Status
 
-Uppdaterad 2026-12-20 11:08 UTC.
+Uppdaterad 2026-12-21 13:30 UTC.
 
-**Senaste svep:** ⚠️ för 173 minuter sedan (2026-12-20T08:14 UTC)
+**Senaste svep:** ⚠️ för 417 minuter sedan (2026-12-21T06:32 UTC)
 
 | | |
 |---|---|
-| Kameror | 814 |
-| Nya bilder i svepet | 813 |
-| Oförändrade | 1 |
+| Kameror | 810 |
+| Nya bilder i svepet | 810 |
+| Oförändrade | 0 |
 | Fel | 0 |
-| Buffert | 0.24 GB i 4 objekt |
+| Buffert | 0.20 GB i 4 objekt |
 
-**Senaste packning:** för 5 timmar sedan — 1 perioder klara, 0 misslyckade.
+**Senaste packning:** för 7 timmar sedan — 1 perioder klara, 0 misslyckade.
 
 ## Arkivet
 
@@ -20,8 +20,10 @@ Ett item per dygn på archive.org. Varje kamera har en video per sextimmarsperio
 
 | dygn | filer | |
 |---|---|---|
+| 2026-12-19 | 6 | [archive.org](https://archive.org/details/trafikkamerarkivet-2026-12-19) |
+| 2026-12-17 | 6 | [archive.org](https://archive.org/details/trafikkamerarkivet-2026-12-17) |
 | 2026-12-16 | 6 | [archive.org](https://archive.org/details/trafikkamerarkivet-2026-12-16) |
-| 2026-12-14 | 6 | [archive.org](https://archive.org/details/trafikkamerarkivet-2026-12-14) |
+| 2026-12-14 | 7 | [archive.org](https://archive.org/details/trafikkamerarkivet-2026-12-14) |
 
 ---
 
